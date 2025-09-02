@@ -1,0 +1,20 @@
+.btn {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.red { background-color: red; }
+.yellow { background-color: yellow; }
+.green { background-color: green; }
+.blue { background-color: blue; }
+
+.flash {
+  opacity: 0.5;
+}
